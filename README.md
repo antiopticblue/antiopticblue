@@ -1,16 +1,10 @@
-## Hi there 👋
-
-<!--
-**antiopticblue/antiopticblue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```
+fn main() {
+    let s: [u8; 30] = [
+        0x1d, 0x30, 0x39, 0x39, 0x3a, 0x79, 0x75, 0x2c, 0x3a, 0x20,
+        0x75, 0x33, 0x3a, 0x20, 0x3b, 0x31, 0x75, 0x38, 0x30, 0x75,
+        0x7d, 0x14, 0x39, 0x37, 0x34, 0x21, 0x34, 0x3b, 0x2c, 0x7c,
+    ];
+    let msg: String = s.iter().map(|b| (b ^ 0x55) as char).collect();
+    println!("{msg}");
+}
